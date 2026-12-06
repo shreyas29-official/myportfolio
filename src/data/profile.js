@@ -9,7 +9,7 @@ export const profile = {
   initials: 'SM',
   title: 'Backend Software Engineer',
   location: 'Bangalore, India',
-  current: 'Backend Developer @ Aquera',
+  current: 'Member of Technical Staff 1 @ Aquera',
   experienceLabel: '1+ year in industry',
   email: 'shreyasman333@gmail.com',
   phone: '+91 7760139825',
@@ -68,7 +68,7 @@ export const focusAreas = [
 export const experience = [
   {
     company: 'Aquera',
-    role: 'Backend Developer',
+    role: 'Member of Technical Staff 1',
     period: 'May 2026 — Present',
     current: true,
     impact: 'Multi-region, serverless delivery',

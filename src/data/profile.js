@@ -14,7 +14,7 @@ export const profile = {
   email: 'shreyasman333@gmail.com',
   phone: '+91 7760139825',
   linkedin: 'https://www.linkedin.com/in/shreyas-m-138b48235',
-  github: 'https://github.com/shreyas29',
+  github: 'https://github.com/shreyas29-official',
   resume: '/Shreyas_M_Resume.pdf',
   // Replace public/profile.jpg with your own photo (portrait works best).
   photo: '/shreyas.jpeg',
@@ -33,12 +33,10 @@ export const profile = {
     'I work hands-on with Node.js, REST APIs, AWS, caching and database systems, and I have experience with Salesforce: working with CRM data and bringing it into the backend services teams rely on.',
   ],
 
-  now: "Building backend services for Aquera's internal CX/CSM Portal on AWS Lambda & API Gateway.",
 }
 
 export const stats = [
   { value: 1, suffix: '+', label: 'Year in industry' },
-  { value: 3, suffix: '', label: 'Companies' },
   { value: 9, suffix: '+', label: 'AWS services used' },
   { value: 7, suffix: '', label: 'ERP modules built' },
 ]
@@ -138,7 +136,7 @@ export const skills = [
   { icon: 'code', title: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'SQL'] },
   { icon: 'database', title: 'Databases', items: ['PostgreSQL', 'MongoDB', 'DynamoDB', 'Firebase', 'Query Optimisation'] },
   { icon: 'monitor', title: 'Frontend', items: ['React', 'Angular', 'Next.js', 'Micro Frontends', 'Tailwind'] },
-  { icon: 'sparkles', title: 'AI Integration', items: ['LLM APIs (OpenAI / OpenRouter)', 'Applied AI Integration'] },
+  { icon: 'sparkles', title: 'AI & Agentic Systems', items: ['Amazon Bedrock', 'Claude (Anthropic)', 'Agentic AI', 'LLM APIs (OpenAI / OpenRouter)', 'MCP (Model Context Protocol)', 'Applied AI Integration'] },
   { icon: 'wrench', title: 'Tools & DevOps', items: ['Git', 'Docker', 'GitHub Actions', 'Postman', 'CI/CD', 'Playwright'] },
   { icon: 'cpu', title: 'Systems & Concepts', full: true, items: ['Database Design', 'Caching', 'Performance Optimisation', 'Debugging', 'Concurrency', 'Data Structures & Algorithms', 'System Design', 'Serverless Architecture'] },
 ]

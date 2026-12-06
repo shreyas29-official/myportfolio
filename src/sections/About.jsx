@@ -64,19 +64,6 @@ export default function About() {
       </motion.dl>
 
       <motion.div
-        className="now"
-        initial="hidden"
-        whileInView="show"
-        viewport={inView}
-        variants={fadeUp}
-      >
-        <span className="now__tag">
-          <span className="pulse" /> Now
-        </span>
-        <p>{profile.now}</p>
-      </motion.div>
-
-      <motion.div
         className="focus"
         initial="hidden"
         whileInView="show"
